@@ -1,0 +1,196 @@
+{
+ "format": "kizuato-re-patch/1",
+ "game": "EiyuuDensetsu3",
+ "lang": "en",
+ "version": "2026.11.21",
+ "created": "2026-11-21T22:09:03.907Z",
+ "title": "The Legend of Heroes III: Shiroki Majo — English translation",
+ "requires": "your own copy of The Legend of Heroes III: Shiroki Majo (Nihon Falcom, PC-98), hard-disk image (.hdi) with the ED3-98 folder",
+ "credits": [
+  "The Legend of Heroes III EN",
+  "Original game © 1994 Nihon Falcom.",
+  "Made with Kizuato Studio"
+ ],
+ "files": [
+  {
+   "path": "ED3-98/ED3_DT00.DAT",
+   "patch": "ED3-98_ED3_DT00.DAT.bps",
+   "source": {
+    "size": 847729,
+    "crc32": "431081d3"
+   },
+   "target": {
+    "size": 921984,
+    "crc32": "d143c84b"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT01.DAT",
+   "patch": "ED3-98_ED3_DT01.DAT.bps",
+   "source": {
+    "size": 809420,
+    "crc32": "192b4043"
+   },
+   "target": {
+    "size": 857536,
+    "crc32": "97cc084c"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT02.DAT",
+   "patch": "ED3-98_ED3_DT02.DAT.bps",
+   "source": {
+    "size": 788547,
+    "crc32": "b14878e4"
+   },
+   "target": {
+    "size": 843776,
+    "crc32": "cc8c6a39"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT03.DAT",
+   "patch": "ED3-98_ED3_DT03.DAT.bps",
+   "source": {
+    "size": 690737,
+    "crc32": "07c24ee3"
+   },
+   "target": {
+    "size": 732352,
+    "crc32": "8faaf377"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT04.DAT",
+   "patch": "ED3-98_ED3_DT04.DAT.bps",
+   "source": {
+    "size": 959058,
+    "crc32": "a393fcd2"
+   },
+   "target": {
+    "size": 1005344,
+    "crc32": "872964c1"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT05.DAT",
+   "patch": "ED3-98_ED3_DT05.DAT.bps",
+   "source": {
+    "size": 832691,
+    "crc32": "d8e03a9f"
+   },
+   "target": {
+    "size": 870976,
+    "crc32": "6354a23b"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT06.DAT",
+   "patch": "ED3-98_ED3_DT06.DAT.bps",
+   "source": {
+    "size": 813764,
+    "crc32": "9abde2a4"
+   },
+   "target": {
+    "size": 859808,
+    "crc32": "b748eef1"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT07.DAT",
+   "patch": "ED3-98_ED3_DT07.DAT.bps",
+   "source": {
+    "size": 501234,
+    "crc32": "47d188ea"
+   },
+   "target": {
+    "size": 518560,
+    "crc32": "6a4370f7"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT08.DAT",
+   "patch": "ED3-98_ED3_DT08.DAT.bps",
+   "source": {
+    "size": 1055627,
+    "crc32": "44865d48"
+   },
+   "target": {
+    "size": 1085504,
+    "crc32": "2df6921b"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT10.DAT",
+   "patch": "ED3-98_ED3_DT10.DAT.bps",
+   "source": {
+    "size": 28704,
+    "crc32": "e791d581"
+   },
+   "target": {
+    "size": 28640,
+    "crc32": "19a53704"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT11.DAT",
+   "patch": "ED3-98_ED3_DT11.DAT.bps",
+   "source": {
+    "size": 43296,
+    "crc32": "aae3a807"
+   },
+   "target": {
+    "size": 41312,
+    "crc32": "eaac6ef7"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT12.DAT",
+   "patch": "ED3-98_ED3_DT12.DAT.bps",
+   "source": {
+    "size": 321056,
+    "crc32": "eb5bee38"
+   },
+   "target": {
+    "size": 323104,
+    "crc32": "192fe646"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT13.DAT",
+   "patch": "ED3-98_ED3_DT13.DAT.bps",
+   "source": {
+    "size": 654172,
+    "crc32": "175cd3ab"
+   },
+   "target": {
+    "size": 650176,
+    "crc32": "614a59f3"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT14.DAT",
+   "patch": "ED3-98_ED3_DT14.DAT.bps",
+   "source": {
+    "size": 374973,
+    "crc32": "20804cdc"
+   },
+   "target": {
+    "size": 377120,
+    "crc32": "9c106458"
+   }
+  },
+  {
+   "path": "ED3-98/ED3_DT13.DAT",
+   "patch": "ED3-98_ED3_DT13.DAT.bps",
+   "source": {
+    "size": 654172,
+    "crc32": "175cd3ab"
+   },
+   "target": {
+    "size": 650176,
+    "crc32": "614a59f3"
+   }
+  }
+ ]
+}
